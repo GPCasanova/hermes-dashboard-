@@ -245,19 +245,6 @@
     "path": "TaskNotes/Tasks/Cambiar categoría docente a asistente.md"
   },
   {
-    "title": "Reunir 150 USD para teléfono",
-    "status": "open",
-    "priority": "high",
-    "due": "2026-12-31",
-    "area": "['[[Familiar]]']",
-    "tags": [
-      "task"
-    ],
-    "is_project": false,
-    "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Reunir 150 USD para teléfono.md"
-  },
-  {
     "title": "Firmar papeles de proyecto en la Direccion mañana",
     "status": "done",
     "priority": "normal",
