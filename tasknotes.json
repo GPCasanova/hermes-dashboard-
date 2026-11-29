@@ -201,6 +201,19 @@
     "path": "TaskNotes/Archive/Optimizar el vault con metodologia PARA y GTD.md"
   },
   {
+    "title": "Buscar cafe con Maria",
+    "status": "open",
+    "priority": "high",
+    "due": "2026-11-29T18:41",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Buscar cafe con Maria.md"
+  },
+  {
     "title": "Crear dos fuentes de Inversión alternativa",
     "status": "in-progress",
     "priority": "high",
@@ -216,21 +229,6 @@
     "path": "TaskNotes/Tasks/Crear dos fuentes de Inversión alternativa.md"
   },
   {
-    "title": "Comprar teléfono de Karell",
-    "status": "in-progress",
-    "priority": "high",
-    "due": "2026-11-30",
-    "area": "[[Familiar]]",
-    "tags": [
-      "task",
-      "tareas",
-      "projects"
-    ],
-    "is_project": true,
-    "has_subtasks": true,
-    "path": "TaskNotes/Tasks/Comprar teléfono de Karell.md"
-  },
-  {
     "title": "Cambiar categoría docente a asistente",
     "status": "in-progress",
     "priority": "high",
@@ -243,6 +241,21 @@
     "is_project": true,
     "has_subtasks": true,
     "path": "TaskNotes/Tasks/Cambiar categoría docente a asistente.md"
+  },
+  {
+    "title": "Comprar teléfono de Karell",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2027-04-30",
+    "area": "[[Familiar]]",
+    "tags": [
+      "task",
+      "tareas",
+      "projects"
+    ],
+    "is_project": true,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Comprar teléfono de Karell.md"
   },
   {
     "title": "Firmar papeles de proyecto en la Direccion mañana",
