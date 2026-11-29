@@ -340,7 +340,8 @@
     "due": "2026-10-14 09:00:00-04:00",
     "area": "None",
     "tags": [
-      "task"
+      "task",
+      "archived"
     ],
     "is_project": false,
     "has_subtasks": false,
