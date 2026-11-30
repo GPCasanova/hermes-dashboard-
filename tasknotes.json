@@ -172,20 +172,6 @@
     "path": "TaskNotes/Archive/Confeccionar expediente para asistente.md"
   },
   {
-    "title": "Completar chequeo evolutivo de Hipertensión Arterial",
-    "status": "in-progress",
-    "priority": "high",
-    "due": "2026-10-30",
-    "area": "[[Fisiológica]]",
-    "tags": [
-      "task",
-      "tareas"
-    ],
-    "is_project": false,
-    "has_subtasks": true,
-    "path": "TaskNotes/Tasks/Completar chequeo evolutivo de Hipertensión Arterial.md"
-  },
-  {
     "title": "Optimizar el vault con metodologia PARA y GTD",
     "status": "done",
     "priority": "high",
@@ -202,16 +188,17 @@
   },
   {
     "title": "Buscar cafe con Maria",
-    "status": "open",
+    "status": "done",
     "priority": "high",
     "due": "2026-11-29T18:41",
     "area": "",
     "tags": [
-      "task"
+      "task",
+      "archived"
     ],
     "is_project": false,
     "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Buscar cafe con Maria.md"
+    "path": "TaskNotes/Archive/Buscar cafe con Maria.md"
   },
   {
     "title": "Crear dos fuentes de Inversión alternativa",
@@ -227,6 +214,20 @@
     "is_project": false,
     "has_subtasks": false,
     "path": "TaskNotes/Tasks/Crear dos fuentes de Inversión alternativa.md"
+  },
+  {
+    "title": "Completar chequeo evolutivo de Hipertensión Arterial",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2026-12-04",
+    "area": "[[Fisiológica]]",
+    "tags": [
+      "task",
+      "tareas"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Completar chequeo evolutivo de Hipertensión Arterial.md"
   },
   {
     "title": "Renovar PythonAnywhere",
