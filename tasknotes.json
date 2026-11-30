@@ -229,6 +229,19 @@
     "path": "TaskNotes/Tasks/Crear dos fuentes de Inversión alternativa.md"
   },
   {
+    "title": "Renovar PythonAnywhere",
+    "status": "open",
+    "priority": "high",
+    "due": "2026-12-25",
+    "area": "004 RECURSOS/IA y Tecnología/",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Renovar PythonAnywhere.md"
+  },
+  {
     "title": "Cambiar categoría docente a asistente",
     "status": "in-progress",
     "priority": "high",
