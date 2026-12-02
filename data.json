@@ -1,7 +1,7 @@
 {
-  "timestamp": 1796237104,
-  "ram": {"free": 612, "total": 3652},
-  "vpn": {"ip": "152.207.109.200", "country": "?"},
+  "timestamp": 1796237405,
+  "ram": {"free": 627, "total": 3652},
+  "vpn": {"ip": "0.0.0.0", "country": "?"},
   "gateway": {"pid": "", "uptime": ""},
   "crons": {"active": 16},
   "inbox": {"count": 1},
