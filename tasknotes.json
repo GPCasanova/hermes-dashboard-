@@ -201,21 +201,6 @@
     "path": "TaskNotes/Archive/Buscar cafe con Maria.md"
   },
   {
-    "title": "Crear dos fuentes de Inversión alternativa",
-    "status": "in-progress",
-    "priority": "high",
-    "due": "2026-11-30",
-    "area": "[[Económica]]",
-    "tags": [
-      "task",
-      "tareas",
-      "projects"
-    ],
-    "is_project": false,
-    "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Crear dos fuentes de Inversión alternativa.md"
-  },
-  {
     "title": "Completar chequeo evolutivo de Hipertensión Arterial",
     "status": "in-progress",
     "priority": "high",
@@ -255,6 +240,21 @@
     "is_project": true,
     "has_subtasks": true,
     "path": "TaskNotes/Tasks/Cambiar categoría docente a asistente.md"
+  },
+  {
+    "title": "Crear dos fuentes de Inversión alternativa",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2027-01-31",
+    "area": "[[Económica]]",
+    "tags": [
+      "task",
+      "tareas",
+      "projects"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Crear dos fuentes de Inversión alternativa.md"
   },
   {
     "title": "Comprar teléfono de Karell",
@@ -447,7 +447,7 @@
     "path": "TaskNotes/Archive/Confeccionar infografia.md"
   },
   {
-    "title": "Crear fondo de inversión de 100mil CUP",
+    "title": "Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1533 e682b7)",
     "status": "open",
     "priority": "normal",
     "due": "2026-11-30",
@@ -455,6 +455,49 @@
     "tags": [
       "task",
       "tareas"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1533 e682b7).md"
+  },
+  {
+    "title": "Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1248 e682b7)",
+    "status": "open",
+    "priority": "normal",
+    "due": "2026-11-30",
+    "area": "[[Económica]]",
+    "tags": [
+      "task",
+      "tareas"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1248 e682b7).md"
+  },
+  {
+    "title": "Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1253 e682b7)",
+    "status": "open",
+    "priority": "normal",
+    "due": "2026-11-30",
+    "area": "[[Económica]]",
+    "tags": [
+      "task",
+      "tareas"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Crear fondo de inversión de 100mil CUP (conflict 2026-12-02 1253 e682b7).md"
+  },
+  {
+    "title": "Crear fondo de inversión de 100mil CUP",
+    "status": "open",
+    "priority": "normal",
+    "due": "2027-01-31",
+    "area": "[[Económica]]",
+    "tags": [
+      "task",
+      "tareas",
+      "projects"
     ],
     "is_project": false,
     "has_subtasks": false,
