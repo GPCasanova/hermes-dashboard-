@@ -267,8 +267,8 @@
       "tareas",
       "projects"
     ],
-    "is_project": true,
-    "has_subtasks": true,
+    "is_project": false,
+    "has_subtasks": false,
     "path": "TaskNotes/Tasks/Comprar teléfono de Karell.md"
   },
   {
