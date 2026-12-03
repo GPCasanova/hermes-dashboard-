@@ -447,6 +447,20 @@
     "path": "TaskNotes/Archive/Confeccionar infografia.md"
   },
   {
+    "title": "Terminar web de Cardiologia en opencode",
+    "status": "done",
+    "priority": "normal",
+    "due": "2026-12-03",
+    "area": "004 RECURSOS/Medicina/",
+    "tags": [
+      "task",
+      "archived"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Archive/Terminar web de Cardiologia en opencode.md"
+  },
+  {
     "title": "Crear fondo de inversión de 100mil CUP",
     "status": "open",
     "priority": "normal",
@@ -460,19 +474,6 @@
     "is_project": false,
     "has_subtasks": false,
     "path": "TaskNotes/Tasks/Crear fondo de inversión de 100mil CUP.md"
-  },
-  {
-    "title": "Terminar web de Cardiologia en opencode",
-    "status": "open",
-    "priority": "normal",
-    "due": "None",
-    "area": "004 RECURSOS/Medicina/",
-    "tags": [
-      "task"
-    ],
-    "is_project": false,
-    "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Terminar web de Cardiologia en opencode.md"
   },
   {
     "title": "Probar la skill crear-nota",
