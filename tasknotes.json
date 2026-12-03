@@ -87,19 +87,6 @@
     "path": "TaskNotes/Archive/Pagar $ Nayra.md"
   },
   {
-    "title": "Pagar Nauta hogar",
-    "status": "done",
-    "priority": "high",
-    "due": "2026-08-12",
-    "area": "[[Familiar]]",
-    "tags": [
-      "task"
-    ],
-    "is_project": false,
-    "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Pagar Nauta hogar.md"
-  },
-  {
     "title": "Crear los comandos externos para obsidian",
     "status": "done",
     "priority": "high",
@@ -240,6 +227,19 @@
     "is_project": true,
     "has_subtasks": true,
     "path": "TaskNotes/Tasks/Cambiar categoría docente a asistente.md"
+  },
+  {
+    "title": "Pagar Nauta hogar",
+    "status": "done",
+    "priority": "high",
+    "due": "2027-01-02",
+    "area": "[[Familiar]]",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Pagar Nauta hogar.md"
   },
   {
     "title": "Crear dos fuentes de Inversión alternativa",
