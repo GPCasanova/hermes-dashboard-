@@ -1,6 +1,6 @@
 {
-  "timestamp": 1796348704,
-  "ram": {"free": 635, "total": 3652},
+  "timestamp": 1796349604,
+  "ram": {"free": 536, "total": 3652},
   "vpn": {"ip": "152.207.145.176", "country": "
 <html><head>
 <meta http-equiv="content-type" content="text/html;charset=utf-8">
@@ -11,7 +11,7 @@
 <h2>Your client does not have permission to get URL <code>/152.207.145.176/country</code> from this server.</h2>
 <h2></h2>
 </body></html>"},
-  "gateway": {"pid": "12518", "uptime": "34:49"},
+  "gateway": {"pid": "", "uptime": ""},
   "crons": {"active": 16},
   "inbox": {"count": 1},
   "gbrain": {"last_sync": 1796286666}

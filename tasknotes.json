@@ -195,11 +195,27 @@
     "area": "[[Fisiológica]]",
     "tags": [
       "task",
-      "tareas"
+      "tareas",
+      "clínico"
     ],
     "is_project": false,
     "has_subtasks": true,
     "path": "TaskNotes/Tasks/Completar chequeo evolutivo de Hipertensión Arterial.md"
+  },
+  {
+    "title": "Preparar examen de discusión",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2026-12-05",
+    "area": "",
+    "tags": [
+      "task",
+      "estudio",
+      "clínico"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Preparar examen de discusión.md"
   },
   {
     "title": "Renovar PythonAnywhere",
@@ -222,7 +238,8 @@
     "area": "",
     "tags": [
       "task",
-      "projects"
+      "projects",
+      "clínico"
     ],
     "is_project": true,
     "has_subtasks": true,
