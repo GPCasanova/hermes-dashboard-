@@ -195,7 +195,6 @@
     "area": "[[Fisiológica]]",
     "tags": [
       "task",
-      "tareas",
       "clínico"
     ],
     "is_project": false,
@@ -259,6 +258,19 @@
     "path": "TaskNotes/Tasks/Pagar Nauta hogar.md"
   },
   {
+    "title": "Reunir 150 dolares",
+    "status": "open",
+    "priority": "high",
+    "due": "2027-01-31",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Reunir 150 dolares.md"
+  },
+  {
     "title": "Crear dos fuentes de Inversión alternativa",
     "status": "in-progress",
     "priority": "high",
@@ -266,7 +278,6 @@
     "area": "[[Económica]]",
     "tags": [
       "task",
-      "tareas",
       "projects"
     ],
     "is_project": false,
@@ -281,7 +292,6 @@
     "area": "[[Familiar]]",
     "tags": [
       "task",
-      "tareas",
       "projects"
     ],
     "is_project": false,
@@ -412,8 +422,7 @@
     "due": "2026-10-15 20:00:00-04:00",
     "area": "['[[Vocacional]]']",
     "tags": [
-      "task",
-      "tareas"
+      "task"
     ],
     "is_project": false,
     "has_subtasks": false,
@@ -478,14 +487,26 @@
     "path": "TaskNotes/Archive/Terminar web de Cardiologia en opencode.md"
   },
   {
+    "title": "Buscar posibles modelos a comprar en la",
+    "status": "open",
+    "priority": "normal",
+    "due": "2026-12-05",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Buscar posibles modelos a comprar en la.md"
+  },
+  {
     "title": "Crear fondo de inversión de 100mil CUP",
     "status": "open",
     "priority": "normal",
     "due": "2027-01-31",
     "area": "[[Económica]]",
     "tags": [
-      "task",
-      "tareas"
+      "task"
     ],
     "is_project": false,
     "has_subtasks": false,
