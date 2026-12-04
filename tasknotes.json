@@ -1,20 +1,5 @@
 [
   {
-    "title": "Estudiar guía SSC de shock séptico pediátrico",
-    "status": "open",
-    "priority": "high",
-    "due": "",
-    "area": "",
-    "tags": [
-      "task",
-      "estudio",
-      "clínico"
-    ],
-    "is_project": false,
-    "has_subtasks": true,
-    "path": "TaskNotes/Tasks/Estudiar guía SSC de shock séptico pediátrico.md"
-  },
-  {
     "title": "Subir bibliografias a Drive",
     "status": "done",
     "priority": "high",
@@ -216,6 +201,21 @@
     "is_project": false,
     "has_subtasks": false,
     "path": "TaskNotes/Tasks/Preparar examen de discusión.md"
+  },
+  {
+    "title": "Estudiar guía SSC de shock séptico pediátrico",
+    "status": "open",
+    "priority": "high",
+    "due": "2026-12-09",
+    "area": "",
+    "tags": [
+      "task",
+      "estudio",
+      "clínico"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Estudiar guía SSC de shock séptico pediátrico.md"
   },
   {
     "title": "Renovar PythonAnywhere",
