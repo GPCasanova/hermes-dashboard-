@@ -203,20 +203,6 @@
     "path": "TaskNotes/Archive/Buscar cafe con Maria.md"
   },
   {
-    "title": "Completar chequeo evolutivo de Hipertensión Arterial",
-    "status": "in-progress",
-    "priority": "high",
-    "due": "2026-12-04",
-    "area": "[[Fisiológica]]",
-    "tags": [
-      "task",
-      "clínico"
-    ],
-    "is_project": false,
-    "has_subtasks": true,
-    "path": "TaskNotes/Tasks/Completar chequeo evolutivo de Hipertensión Arterial.md"
-  },
-  {
     "title": "Preparar examen de discusión",
     "status": "in-progress",
     "priority": "high",
@@ -258,6 +244,20 @@
     "is_project": true,
     "has_subtasks": true,
     "path": "TaskNotes/Tasks/Cambiar categoría docente a asistente.md"
+  },
+  {
+    "title": "Completar chequeo evolutivo de Hipertensión Arterial",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2027-01-01",
+    "area": "[[Fisiológica]]",
+    "tags": [
+      "task",
+      "clínico"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Completar chequeo evolutivo de Hipertensión Arterial.md"
   },
   {
     "title": "Pagar Nauta hogar",
