@@ -1,5 +1,20 @@
 [
   {
+    "title": "Estudiar guía SSC de shock séptico pediátrico",
+    "status": "open",
+    "priority": "high",
+    "due": "",
+    "area": "",
+    "tags": [
+      "task",
+      "estudio",
+      "clínico"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Estudiar guía SSC de shock séptico pediátrico.md"
+  },
+  {
     "title": "Subir bibliografias a Drive",
     "status": "done",
     "priority": "high",
