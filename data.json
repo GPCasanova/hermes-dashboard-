@@ -1,17 +1,17 @@
 {
-  "timestamp": 1796448604,
-  "ram": {"free": 495, "total": 3652},
-  "vpn": {"ip": "152.206.5.88", "country": "
+  "timestamp": 1796448904,
+  "ram": {"free": 743, "total": 3652},
+  "vpn": {"ip": "152.206.205.88", "country": "
 <html><head>
 <meta http-equiv="content-type" content="text/html;charset=utf-8">
 <title>403 Forbidden</title>
 </head>
 <body text=#000000 bgcolor=#ffffff>
 <h1>Error: Forbidden</h1>
-<h2>Your client does not have permission to get URL <code>/152.206.5.88/country</code> from this server.</h2>
+<h2>Your client does not have permission to get URL <code>/152.206.205.88/country</code> from this server.</h2>
 <h2></h2>
 </body></html>"},
-  "gateway": {"pid": "16333", "uptime": "19:50"},
+  "gateway": {"pid": "16333", "uptime": "24:50"},
   "crons": {"active": 16},
   "inbox": {"count": 1},
   "gbrain": {"last_sync": 1796286666}
