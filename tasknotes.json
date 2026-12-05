@@ -218,6 +218,21 @@
     "path": "TaskNotes/Tasks/Estudiar guía SSC de shock séptico pediátrico.md"
   },
   {
+    "title": "Estudiar estado epiléptico pediátrico",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2026-12-10",
+    "area": "",
+    "tags": [
+      "task",
+      "estudio",
+      "clínico"
+    ],
+    "is_project": false,
+    "has_subtasks": true,
+    "path": "TaskNotes/Tasks/Estudiar estado epiléptico pediátrico.md"
+  },
+  {
     "title": "Renovar PythonAnywhere",
     "status": "open",
     "priority": "high",
