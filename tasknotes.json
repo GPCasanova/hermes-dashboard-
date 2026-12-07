@@ -233,6 +233,19 @@
     "path": "TaskNotes/Tasks/Estudiar estado epiléptico pediátrico.md"
   },
   {
+    "title": "Crear sección de tercer año",
+    "status": "open",
+    "priority": "high",
+    "due": "2026-12-16",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Crear sección de tercer año.md"
+  },
+  {
     "title": "Renovar PythonAnywhere",
     "status": "open",
     "priority": "high",
@@ -301,6 +314,19 @@
     "path": "TaskNotes/Tasks/Reunir 150 dolares.md"
   },
   {
+    "title": "Implementación Web Pediacrit",
+    "status": "in-progress",
+    "priority": "high",
+    "due": "2027-01-31",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Implementación Web Pediacrit.md"
+  },
+  {
     "title": "Crear dos fuentes de Inversión alternativa",
     "status": "in-progress",
     "priority": "high",
@@ -327,6 +353,19 @@
     "is_project": false,
     "has_subtasks": false,
     "path": "TaskNotes/Tasks/Comprar teléfono de Karell.md"
+  },
+  {
+    "title": "Personalizar android",
+    "status": "open",
+    "priority": "normal",
+    "due": "",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Personalizar android.md"
   },
   {
     "title": "Firmar papeles de proyecto en la Direccion mañana",
