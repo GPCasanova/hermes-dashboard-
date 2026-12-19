@@ -355,19 +355,6 @@
     "path": "TaskNotes/Tasks/Comprar teléfono de Karell.md"
   },
   {
-    "title": "Personalizar android",
-    "status": "open",
-    "priority": "normal",
-    "due": "",
-    "area": "",
-    "tags": [
-      "task"
-    ],
-    "is_project": false,
-    "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Personalizar android.md"
-  },
-  {
     "title": "Terminar web de cálculos ucip",
     "status": "open",
     "priority": "normal",
@@ -379,6 +366,20 @@
     "is_project": false,
     "has_subtasks": false,
     "path": "TaskNotes/Tasks/Terminar web de cálculos ucip.md"
+  },
+  {
+    "title": "Personalizar android",
+    "status": "done",
+    "priority": "normal",
+    "due": "",
+    "area": "",
+    "tags": [
+      "task",
+      "archived"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Archive/Personalizar android.md"
   },
   {
     "title": "Firmar papeles de proyecto en la Direccion mañana",
