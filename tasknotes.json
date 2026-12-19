@@ -368,6 +368,19 @@
     "path": "TaskNotes/Tasks/Personalizar android.md"
   },
   {
+    "title": "Terminar web de cálculos ucip",
+    "status": "open",
+    "priority": "normal",
+    "due": "",
+    "area": "",
+    "tags": [
+      "task"
+    ],
+    "is_project": false,
+    "has_subtasks": false,
+    "path": "TaskNotes/Tasks/Terminar web de cálculos ucip.md"
+  },
+  {
     "title": "Firmar papeles de proyecto en la Direccion mañana",
     "status": "done",
     "priority": "normal",
@@ -491,11 +504,12 @@
     "due": "2026-10-15 20:00:00-04:00",
     "area": "['[[Vocacional]]']",
     "tags": [
-      "task"
+      "task",
+      "archived"
     ],
     "is_project": false,
     "has_subtasks": false,
-    "path": "TaskNotes/Tasks/Revisar bibliografias de sepis.md"
+    "path": "TaskNotes/Archive/Revisar bibliografias de sepis.md"
   },
   {
     "title": "Restructurar conferencias de Cardiologia",
