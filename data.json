@@ -1,8 +1,8 @@
 {
-  "timestamp": 1797727543,
-  "ram": {"free": 706, "total": 3652},
-  "vpn": {"ip": "152.207.147.233", "country": "?"},
-  "gateway": {"pid": "29398", "uptime": "45:28"},
+  "timestamp": 1797727805,
+  "ram": {"free": 946, "total": 3652},
+  "vpn": {"ip": "0.0.0.0", "country": "?"},
+  "gateway": {"pid": "29398", "uptime": "49:51"},
   "crons": {"active": 16},
   "inbox": {"count": 1},
   "gbrain": {"last_sync": 1797494407}
