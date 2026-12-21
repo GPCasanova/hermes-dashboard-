@@ -1,6 +1,6 @@
 {
-  "timestamp": 1797824706,
-  "ram": {"free": 895, "total": 3652},
+  "timestamp": 1797825010,
+  "ram": {"free": 951, "total": 3652},
   "vpn": {"ip": "0.0.0.0", "country": "?"},
   "gateway": {"pid": "", "uptime": ""},
   "crons": {"active": 16},
